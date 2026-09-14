@@ -1,2 +1,4 @@
-![touyarui](https://static.klipy.com/ii/a8ada81afc59159ea5c8927feffa2e31/7e/5a/f2n3eT0q56BFi.gif)
-<br> ![coffe](https://komarev.com/ghpvc/?username=toyarui&color=blue&label=☕🎈)
+<div align="center">
+  <img width="640" height="378" alt="Image" src="https://github.com/user-attachments/assets/d2b7f59f-0c72-494e-ad49-7b7c42ec8771" />
+
+  ![](https://komarev.com/ghpvc/?username=toyarui&color=910C2B&label=☕🎈&style=flat-square)
