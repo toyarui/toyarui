@@ -1,4 +1,4 @@
 <div align="center">
-  <img width="640" height="378" alt="Image" src="https://github.com/user-attachments/assets/d2b7f59f-0c72-494e-ad49-7b7c42ec8771" />
+  <img width="709" height="419" alt="giphy (3)" src="https://github.com/user-attachments/assets/e83d1733-2be1-4508-b545-7506829f8f99" />
 
   ![](https://komarev.com/ghpvc/?username=toyarui&color=910C2B&label=☕🎈&style=flat-square)
